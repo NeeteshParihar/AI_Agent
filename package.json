@@ -1,0 +1,16 @@
+{
+  "name": "24_ai_agent_project",
+  "version": "1.0.0",
+  "description": "this is the prototype of the ai agent using langchain ",
+  "main": "./src/agent.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Neetesh Parihar",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "nodemon": "^3.1.10"
+  }
+}
